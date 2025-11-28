@@ -1,0 +1,5 @@
+{
+  "name": "數制大師 (Number System Master)",
+  "description": "一個互動式數字系統學習平台，包含二進位、八進位、十進位與十六進位的轉換教學、AI 導師解說與趣味學習遊戲。",
+  "requestFramePermissions": []
+}
